@@ -1,0 +1,37 @@
+When data base needed I have to create a new folder db.js on this purpose. 
+This folder must be linked in index.html: <script src="./scripts/db.js" defer></script>
+
+
+
+an array is introduced through []. This is used for adding list of items.  
+an object is introduced through {} It is used to store details or properties about items.” 
+
+Example:
+
+let questions = [
+    {
+        "question": "De ce își țin coniferele acele atât de mult timp, de parca fac economie de frunze?",
+        "answers": [
+            "Pentru că nu știu să facă frunze noi",
+            "Pentru a reduce pierderea de apă în medii reci și uscate",
+            "Pentru că sunt prea zgârcite să le schimbe anual",
+            "Pentru a impresiona foioasele din jur"
+        ],
+        "right_answer": 1,
+        "explanation": "Acele persistente reduc pierderea de apă și sunt eficiente în medii reci sau sărace în nutrienți."
+    },
+]
+
+"question","answers","right_answer" and "explanation" are KEYS
+
+"De ce își țin coniferele acele atât de mult timp, de parca fac economie de frunze?"
+  "Pentru că nu știu să facă frunze noi",
+  "Pentru a reduce pierderea de apă în medii reci și uscate",
+ "Pentru că sunt prea zgârcite să le schimbe anual",
+ "Pentru a impresiona foioasele din jur"    Those are VALUES
+
+ The method I have used on creating this database is JSON (JavaScript Object Notation)
+
+
+
+

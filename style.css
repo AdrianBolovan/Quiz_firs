@@ -1,0 +1,236 @@
+body, html {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: justify;
+    font-family: 'Sour Gummy';
+    
+}
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Sour Gummy';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/sour-gummy-v3-latin-regular.woff2') format('woff2'); 
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: #3bb0fd;
+    color: white;
+    text-shadow: -1px -1px 0 black, 
+    1px -1px 0 black, 
+    -1px 1px 0 black, 
+    1px 1px 0 black;
+}
+
+.title {
+    color: #fdeb23;
+}
+
+
+.happy-firs {
+    width: 100%;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.hiphop-firs {
+    width: 100%;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.hiphop-style {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    font-size: 15px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    width: 100%;
+    
+}
+
+li {
+    padding: 10px 0;
+    width: 100%;
+    font-size: 15px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 4px 0;
+    border: solid 1px black;
+}
+
+li:hover {
+    background-color: blanchedalmond;
+}
+
+.text-poetry {
+    padding: 10px 0;
+    width: 100%;
+    font-size: 15px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 4px 0;
+    /* border: solid 1px black; */
+}
+
+.wrong-answer { 
+    background-color: rgb(148, 30, 30);
+}
+
+.right-answer {
+    background-color: rgb(9, 132, 9);
+}
+
+.explanation {
+    color: rgb(2, 114, 2);
+    pointer-events: none; 
+}
+
+.d-none {
+    display: none !important;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding-block-end: 50px;
+    background-color: #e69873;
+    
+}
+
+.quiz {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.questions-and-btn {
+
+    display: flex;
+    align-items: last baseline;
+    gap: 10px;
+    
+    
+}
+
+.next-btn {
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color:#9d5f47;
+    cursor: pointer;
+    padding: 10 10px;
+}
+
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    height: 2%;
+    background-color: #4a2b0c;
+    background: linear-gradient(
+    to bottom,
+    #4a2b0c 0%,
+    #2a1807 60%,
+    #000000 100%
+  );
+    
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    color: blanchedalmond;
+}
+
+.header-final {
+  background-color: #1f2f45;
+  background: linear-gradient(to bottom,  #1f2f45 70%, #131e30);
+  padding: 20px;
+  height: 10%;
+}
+
+.main-final {
+    background-color: #623d19;
+}
+
+.text-poetry {
+    color: rgba(255, 255, 0, 0.541);
+}
+
+footer.a {
+    background-color: #ac6645;
+      background: linear-gradient(
+    to bottom,
+    #e69873 0%,
+    #965943 50%,
+    #00000079 100%
+  );
+}
+
+@media (max-width: 600px) {
+    .happy-firs {
+        width: 80%;
+        height: 200px;
+    }
+
+    .hiphop-firs {
+        width: 80%;
+        height: 200px;
+    }
+
+    h2 {
+        display: flex;
+        justify-content: center;
+        margin-left: 10px;
+        margin-right: 10px;
+        flex-direction: wrap;
+    }
+    .questions-and-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+    .happy-firs {
+        width: 90%;
+        height: 164px;
+    }
+
+    .questions-and-btn {
+        gap: 0;
+}
+}

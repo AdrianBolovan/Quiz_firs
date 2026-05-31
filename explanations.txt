@@ -1,0 +1,103 @@
+                          How to start a project
+
+1. First of all I need a main folder of the project. 
+
+2. In the main folder I need an asset folder, which contains img, audio and font folders. 
+Then I drag an drop the asset foldet in VS Code.
+
+3. In VS Code I create three pages:
+index.HTML
+style.CSS
+script.js
+
+If the project is bigger and needs more style files, or script files then I also create in VS Code:
+styles folder
+scripts folder
+
+So I am ready to start writing the project.
+
+
+astea sunt setarile de inceput pt display si pozitionare 
+
+CSS:
+* {
+    margin: 0;
+    box-sizing: border-box; (width includes padding + border (no surprise overflow))
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+OR:
+
+html,
+body {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box; (width includes padding + border (no surprise overflow))
+  margin: 0;
+  height: 100%;
+}
+
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    width: 100%;
+    max-width: 1440px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    max-width: 1440px;
+    width: 100%;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+PT o schelet clasic de HTML de genul:
+
+<body>
+    <header>
+    <nav> ....... </nav>
+    </header>
+    <main>
+        .......
+    </main>
+    <footer>  
+        ...................
+    </footer>
+</body>
+
+
+
+
+How to add a font style in CSS: 
+
+I download the font on: https://gwfh.mranftl.com/fonts
+I save it in a font file inside project folder
+I add it in CSS, using @ font-face {
+    here copy the code from the site. Check the downloaded file was linked propperly
+} 
+I add the chosen font-family in body
+
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Sour Gummy';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/sour-gummy-v3-latin-regular.woff2') format('woff2'); 
+}

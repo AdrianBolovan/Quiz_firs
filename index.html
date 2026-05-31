@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codrul verde</title>
+    <link rel="icon" href="./assets/img/favicon.png">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/style.css">
+    <!-- Scripts -->
+    <script src="./scripts/db.js" defer></script>
+    <script src="/script.js" defer></script>
+</head>
+<body>
+  <audio id="background_music" src="./assets/audio/background_sound.mp3" loop></audio>
+  <audio id="click_audio" src="./assets/audio/click_sound.mp3"></audio>
+  <audio id="right_sound" src="./assets/audio/success_sound.mp3"></audio>
+  <audio id="wrong_sound" src="./assets/audio/negative_sound.mp3"></audio>
+  <audio id="rap_sound" src="./assets/audio/hip_hop_sound.mp3"></audio>
+  <header id="color_header" class="title">Brazii cei rapperi
+    <nav></nav>
+  </header>
+  <main id="final_main">
+    <section class="quiz d-none">
+        <img class="happy-firs" src="./assets/img/happy firs.png" alt="">
+        <div class="text-quiz">
+            <h2 id="question_text"></h2>
+            <div class="questions-and-btn">
+            <ul>
+                <li id="first_answer"></li>
+                <li id="second_answer"></li>
+                <li id="third_answer"></li>
+                <li id="fourth_answer"></li>
+                <li id="facts" class="explanation d-none"></li>
+            </ul>
+            <button id="next_btn" class="next-btn">Înainte</button>
+            </div>
+        </div>
+    </section>
+    <section id="poetry_section" class="hiphop-style d-none">
+        <img class="hiphop-firs" src="./assets/img/hip-hop-firs.png" alt="a picture of trees">
+        <div id="text_poetry" class="text-poetry"></div>
+    </section>
+  </main>  
+  <footer class="a">
+  <div id="footer_color"class="footer-container">Adrian Bolovan &nbsp&nbsp&nbsp&nbsp All right are reserved</div>
+  </footer>
+</body>
+</html> 
